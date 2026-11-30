@@ -139,7 +139,8 @@
     const w = artOf(t), r = artOf(t, 'risk'), ic = artOf(t, 'icon'), ld = t.ld || t.d, le = t.le || t.e;
     return `<div class="card2"><div class="thead">${ic ? `<img class="ticon" src="art/${esc(ic)}" alt="" draggable="false">` : ''}<div class="st-term">${esc(t.t)}</div></div>
  <div class="blk"><div class="k">Что это</div><div class="x">${para(ld)}</div></div>
- ${le ? `<div class="blk risk"><div class="k">Чем грозит</div><div class="x">${para(le)}</div></div>` : ''}</div>
+ ${le ? `<div class="blk risk"><div class="k">Чем грозит</div><div class="x">${para(le)}</div></div>` : ''}
+ ${t.lp ? `<div class="blk safe"><div class="k">Как защититься</div><div class="x">${para(t.lp)}</div></div>` : ''}</div>
  ${w || r ? '<p class="down">↓ Ниже — картинки</p>' : ''}
  ${w ? `<p class="ph">Как это работает</p><div class="st-pic"><img src="art/${esc(w)}" alt="Картинка: что такое ${esc(t.t)}" draggable="false"></div>` : ''}
  ${r ? `<p class="ph">Что будет, если ошибиться</p><div class="st-pic"><img src="art/${esc(r)}" alt="Комикс: чем грозит" draggable="false"></div>` : ''}`;

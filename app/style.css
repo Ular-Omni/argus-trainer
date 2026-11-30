@@ -116,6 +116,7 @@ button:disabled{opacity:.4;cursor:default}
 .ticon{width:80px;height:80px;flex:none;object-fit:contain}
 .blk{margin-bottom:16px}.blk .k{font-size:13px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
 .blk .x{font-size:18px;line-height:1.4}.blk.risk{border-left:4px solid var(--bad);padding-left:12px}
+.blk.safe{border-left:4px solid var(--v);padding-left:12px}
 .down{text-align:center;color:var(--mut);font-size:14px;margin:-4px 0 14px}
 .ph{font-size:13px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:18px auto 6px;max-width:440px}
 .fbt{display:flex;align-items:center;gap:10px;margin:2px 0 6px}.fbt img{width:52px;height:52px;flex:none;object-fit:contain}
